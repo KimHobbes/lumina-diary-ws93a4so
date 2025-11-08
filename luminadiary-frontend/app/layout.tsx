@@ -5,7 +5,7 @@ import { NavBar } from "@/components/NavBar";
 
 export const metadata: Metadata = {
   title: "LuminaDiary - Your Private Diary, Fully Encrypted",
-  description: "Privacy-preserving encrypted diary platform with FHEVM",
+  description: "Privacy-preserving encrypted diary platform built with FHEVM technology",
 };
 
 export default async function RootLayout({
