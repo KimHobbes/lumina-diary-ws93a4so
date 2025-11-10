@@ -15,6 +15,7 @@ export function WalletStatus() {
     ? `${address.slice(0, 6)}...${address.slice(-4)}`
     : "";
 
+  // Map chain IDs to readable names
   const chainName =
     chainId === 31337
       ? "Localhost"
