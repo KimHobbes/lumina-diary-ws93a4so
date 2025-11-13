@@ -45,6 +45,7 @@ export default function DashboardPage() {
     sameSigner,
   });
 
+  // Load dashboard statistics when contract and FHEVM are ready
   useEffect(() => {
     const loadData = async () => {
       if (!luminaDiary.contractAddress || fhevmStatus !== "ready") {
