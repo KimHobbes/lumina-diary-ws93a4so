@@ -22,6 +22,7 @@ type LuminaDiaryInfoType = {
   chainName?: string;
 };
 
+// Get LuminaDiary contract info by chain ID
 function getLuminaDiaryByChainId(
   chainId: number | undefined
 ): LuminaDiaryInfoType {
@@ -32,6 +33,7 @@ function getLuminaDiaryByChainId(
   const entry =
     LuminaDiaryAddresses[chainId.toString() as keyof typeof LuminaDiaryAddresses];
 
+  // Return default if entry not found or address is zero
   if (!entry || entry.address === ethers.ZeroAddress) {
     return { abi: LuminaDiaryABI.abi, chainId };
   }

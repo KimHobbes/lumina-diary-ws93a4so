@@ -43,9 +43,9 @@ export function useFhevm(parameters: {
   );
 
   const refresh = useCallback(() => {
-    // Provider or chainId has changed. Abort immediately
+    // Provider or chainId has changed, abort current initialization
     if (_abortControllerRef.current) {
-      // Make sure _providerRef.current + _chainIdRef.current are undefined during abort
+      // Clear provider and chainId refs during abort to prevent stale state
       _providerRef.current = undefined;
       _chainIdRef.current = undefined;
 
