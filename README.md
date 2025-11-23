@@ -34,9 +34,9 @@ A privacy-preserving diary application built with Fully Homomorphic Encryption (
 
 ### Smart Contracts
 - **Solidity**: Smart contract language
-- **FHEVM v0.9**: Fully Homomorphic Encryption Virtual Machine
+- **FHEVM v0.9.1**: Fully Homomorphic Encryption Virtual Machine
 - **Hardhat**: Development environment
-- **Ethers.js v6**: Ethereum library
+- **Ethers.js v6.15.0**: Ethereum library
 
 ### Frontend
 - **Next.js 15**: React framework
@@ -169,10 +169,11 @@ npm run build
 
 ## Development Notes
 
-- The project uses FHEVM v0.9 with `ZamaEthereumConfig`
+- The project uses FHEVM v0.9.1 with `ZamaEthereumConfig`
 - Frontend supports both mock mode (localhost) and production mode (Sepolia)
 - All decryption operations require fresh signatures (no caching)
 - WASM files are included in the public directory for FHEVM runtime
+- Relayer SDK v0.3.0-5 and Mock Utils v0.3.0-1 are used for FHEVM integration
 
 ## License
 
